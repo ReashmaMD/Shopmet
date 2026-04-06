@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&display=swap');
+  :root{
+  --col1:#0c92b4;
+  --col2:#ffc107;
+  --col3:#fff;
+  --col4:#080808;
+  --bs-blue: #0d6efd;
+    
+}
+/* Carousel Container */
+.container-fluid a{
+    font-family: "luckiest guy", serif;
+  font-optical-sizing: auto;
+}
+a.navbar-brand{
+color: #fff;
+}
+.toptop .container-fluid{
+  background-color: #5a827e;
+}
+#carouselExampleInterval {
+  max-width: 1350px;   /* Set desired max width */
+  height: 800px;      /* Set desired height */
+  margin: auto;     /* Center horizontally */
+  overflow: hidden;   /* Hide overflow */
+  border-radius: 10px; /* Optional rounded corners */
+}
+
+/* Carousel Images */
+#carouselExampleInterval .carousel-item img {
+  object-fit: cover;   /* Cover the container without stretching */
+  width: 100%;
+  height: 100%;
+}
+.carousel-inner{
+  position: relative;
+}
+.topright{
+  position: absolute;
+  top: 20px;
+  right: 50px;
+  font-size: xx-large;
+  color:#000;
+  font-family: "Chiron Sung HK", serif;
+}
+.centered{
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-20%, -90%);
+  font-size: xx-large;
+  color: #d63384;
+  font-family: "Chiron Sung HK", serif ;
+}
+.img{
+  width: 199%;
+  height:auto;
+  object-fit: cover;
+  opacity:0.5;
+}
+.wholeback{
+  background-color: #1a1621;
+}
+.navtab{
+background-color: #1a1621;
+}
+.nav-item a{
+   font-family: "Chiron Sung HK", serif;
+  color:#fff;
+  display:flex;
+  justify-content: space-between; 
+  align-items: normal;
+}
+.nav-item a:hover{
+  color:#0c92b4;
+  background-color: #fff;
+}
+.nav-item a:active{
+  color:#0c92b4;
+  background-color: #fff;
+}
+.topbar a.nav-link, a.dropdown-item{
+  color:#fff;
+}
+
+.wholeback{
+  display:flex;
+}
+.carouselslide{
+  background-color: #EEECF4;
+}
+.d-flex{
+  width:60%;
+  height:40px;
+  display:flex;
+  justify-content: space-between;
+  background-color: #fff;
+  font-family: "Chiron Sung HK", serif;
+}
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr)) ;
+gap:10px;
+margin-top: 30px;
+}
+.card{
+  background-color: #fff;
+  padding: 10px;
+  border:1px solid #ccc;
+  box-sizing:border-box ;
+}
+.bg{
+  background-color: #B5CFB7;
+}
+
+/* Styles for the horizontally scrolling image cards in Fashion Dresses section */
+.horizontal-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  padding-bottom: 1rem; /* For scrollbar visibility */
+}
+.horizontal-scroll-container .card .rating {
+  padding: 0.25rem 0.5rem; /* Reduced padding slightly */
+  font-size: 0.9rem;
+  text-align: center;
+  flex-grow: 1; /* Allow rating to take available space */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2; /* Adjust line height for better spacing */
+}
+
+.horizontal-scroll-container .card {
+  width: 150px;
+  height: 200px; /* Fixed height for the card */
+  margin-right: 0;
+  padding: 0;
+  border: none; /* As per original inline style preference */
+  flex-shrink: 0; /* Prevent items from shrinking */
+  overflow: hidden; /* Clip content if it overflows */
+  display: flex;
+  flex-direction: column; /* Stack image and rating vertically */
+  background-color: #fff; /* Ensure card background is white if not globally set */
+}
+
+.horizontal-scroll-container .card img {
+  width: 100%;
+  height: 160px; /* Adjusted height to make space for rating */
+  object-fit: cover; /* Ensures image covers, might crop */
+  display: block;
+}
+
+.horizontal-scroll-container .card .rating span {
+  margin-right: 0.25rem; /* Space between star and number */
+  color: #ffc107; /* Example color for the star */
+}
+
+.footer-shopmet {
+  background-color: #232F3E;
+  color: white;
+  padding-top: 30px;
+}
+
+.footer-top h6 {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-top ul li a {
+  color: #DDDDDD;
+  text-decoration: none;
+  line-height: 2;
+}
+
+.footer-top ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-middle {
+  background-color: #131A22;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  text-decoration: none;
+  color: white;
+}
+
+.footer-bottom {
+  background-color: #131A22;
+  padding: 15px 0;
+  border-top: 1px solid #3A4553;
+}
+
+.footer-bottom .text-muted {
+  color: #999;
+}
+
+.footer-bottom ul {
+  margin-bottom: 0;
+}
+
+.footer-bottom .list-inline-item a {
+  color: #999;
+  text-decoration: none;
+}
+
+/* Star Rating System Styles */
+.rating-container {
+    display: flex; /* Align stars and number horizontally */
+    align-items: center; /* Vertically align items */
+    font-size: 1.5rem; /* Adjust star size */
+    margin-top: 0.5rem; /* Space above the rating */
+    margin-bottom: 1rem; /* Space below the rating */
+}
+
+.star {
+    cursor: pointer; /* Indicate that stars are clickable */
+    color: #ccc; /* Default colorless/grey state */
+    margin-right: 2px; /* Small spacing between stars */
+    transition: color 0.2s ease-in-out; /* Smooth color transition */
+}
+
+.star.active {
+    color: gold; /* Golden color for active stars */
+}
+
+.numerical-rating {
+    margin-left: 0.75rem; /* Space between stars and number */
+    font-weight: bold;
+    font-size: 1.2rem; /* Adjust numerical display size */
+}
+
+<script>
+    var x = document.getElementById("demo");
+
+    function getLocation() {
+      if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(showPosition, showError);
+      } else {
+        x.innerHTML = "Geolocation is not supported by this browser.";
+      }
+    }
+
+    function showPosition(position) {
+      x.innerHTML = "Latitude: " + position.coords.latitude +
+      "<br>Longitude: " + position.coords.longitude;
+    }
+
+    function showError(error) {
+      switch(error.code) {
+        case error.PERMISSION_DENIED:
+          x.innerHTML = "User denied the request for Geolocation."
+          break;
+        case error.POSITION_UNAVAILABLE:
+          x.innerHTML = "Location information is unavailable."
+          break;
+        case error.TIMEOUT:
+          x.innerHTML = "The request to get user location timed out."
+          break;
+        case error.UNKNOWN_ERROR:
+          x.innerHTML = "An unknown error occurred."
+          break;
+      }
+    }
+  </script>

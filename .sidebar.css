@@ -1,0 +1,19 @@
+.sidebar{
+  width: 300px;
+  height: 700px;
+  margin-top: 100px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position:fixed ;
+  top: 0;
+  left: 0;
+  padding: 2px;
+  background-color: var(--col1);
+  color:var(--col2);
+}
+.sidebar-menus a{
+color:var(--bs-black);
+display:flex;
+flex-direction: column;
+}
